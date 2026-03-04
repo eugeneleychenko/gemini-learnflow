@@ -28,7 +28,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 # gemini-2.5-flash-preview-05-20 is the GA model that supports interleaved
 # text + image generation via responseModalities.
-INTERLEAVED_MODEL = "gemini-2.5-flash-preview-05-20"
+INTERLEAVED_MODEL = "models/gemini-2.5-flash-image"
 
 
 def _build_client() -> genai.Client:
